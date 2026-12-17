@@ -10,22 +10,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download every page and file of bennettlin.net
+      - name: Download files the pages load with JavaScript
         run: |
-          rm -rf site && mkdir -p site
-          cd site
-          wget --mirror --page-requisites --no-host-directories -e robots=off \
-               --restrict-file-names=nocontrol --no-verbose \
-               --domains=bennettlin.net https://bennettlin.net/ || true
-          for f in favicon.ico robots.txt sitemap.xml 404.html; do
-            [ -e "$f" ] || wget -q "https://bennettlin.net/$f" -O "$f" || rm -f "$f"
-          done
-          find . -type f | sort > ../mirror-manifest.txt
-          echo "files: $(wc -l < ../mirror-manifest.txt)"; du -sh .
+          fail=0
+          while read -r p; do
+            [ -z "$p" ] && continue
+            mkdir -p "site/$(dirname "$p")"
+            if ! wget -q "https://bennettlin.net/$p" -O "site/$p"; then echo "FAILED $p"; rm -f "site/$p"; fail=1; fi
+          done < fetch-list.txt
+          find site -type f | sort > mirror-manifest.txt
+          echo "files: $(wc -l < mirror-manifest.txt)"; du -sh site
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add -A site mirror-manifest.txt
-          git commit -m "Import current bennettlin.net from the live site" || echo "nothing to commit"
+          git commit -m "Import photography images and gear photos from the live site" || echo "nothing to commit"
           git push
