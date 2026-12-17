@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2019 FTC 8579 Robot — Bennett Lin</title>
+<meta name="description" content="Designed the omni-directional chassis out of aluminum extrusion frames, giving the robot full strafing mobility around the field. The intake used…">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2019 FTC 8579 Robot — Bennett Lin">
+<meta property="og:description" content="Designed the omni-directional chassis out of aluminum extrusion frames, giving the robot full strafing mobility around the field. The intake used…">
+<meta property="og:image" content="img/ftc8579_1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo_sq.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+  .masonry{display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:start}
+  .col{display:flex; flex-direction:column; gap:36px}
+  .block h3{font-family:var(--mono); font-size:1rem; font-weight:600; text-align:center; margin-bottom:14px}
+  .block p{color:var(--ink-soft); text-align:center; font-size:1.05rem}
+  .yt-embed{position:relative; width:100%; aspect-ratio:16/9; border:1px solid var(--line); overflow:hidden; margin-bottom:14px}
+  .yt-embed iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+  .block img, .block video{width:100%; border:1px solid var(--line); margin-bottom:14px}
+  @media(max-width:760px){ .masonry{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class='mark' href='/engineering/'><img class="logo-img" src="img/logo_sq.jpg" alt="Bennett Lin">Bennett Lin</a>
+    <div class="navbtns">
+      <a class='active' href='/engineering/projects'>Projects</a>
+      <a href='/engineering/resume'>Resume</a>
+      <a href='/engineering/contact'>Contact</a>
+      <a href='/photography/'>Photography</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+<div class="pagehead">
+  <div class="tblock"><span class="status built">BUILT</span></div>
+  <h1>2019 FTC 8579 Robot</h1>
+</div>
+
+<main>
+  <div class="story">
+    <section class="sec"><div class="sec-media" style="max-width:calc(var(--rowh) * 1.7778 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.7778 + 0px)"><div class="yt" style="flex:1.7778 1.7778 0;aspect-ratio:1.7778"><iframe src="https://www.youtube.com/embed/gukfE9tpTIQ" title="2019 FTC 8579 Robot" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div></div></div><div class="sec-text"><h3>Overview</h3><p>Designed the omni-directional chassis out of aluminum extrusion frames, giving the robot full strafing mobility around the field. The intake used trimmed-down star wheels to pick up the rubber scoring rings (game pieces) off the floor, feeding them into a conveyor system built from extruded zip ties sized to the width of the ring.</p></div></section>
+    <section class="sec flip"><div class="sec-text"><h3>Flywheel Shooter</h3><p>The conveyor carried each ring forward into a pair of 4-inch diameter compliant flywheels, which spun up and shot the ring across the field into the scoring zones.</p><h3>Capstone Mechanism</h3><p>Capstone manipulation was handled by a simple pivot arm with a rope run to a winch, which pulled the capstone off the ground once a servo-actuated clamp secured it.</p></div><div class="sec-media" style="max-width:calc(var(--rowh) * 1.0000 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.0000 + 0px)"><img loading="lazy" decoding="async" src="img/ftc8579_1.jpg" alt="2019 FTC 8579 Robot" style="flex:1.0000 1.0000 0;aspect-ratio:1.0000"></div></div></section>
+  </div>
+</main>
+</div>
+
+<footer>
+  <div class="footer-contact">
+    <a href="mailto:blin11@mit.edu">blin11@mit.edu</a>
+    <span class="sep">·</span>
+    <a href="tel:3472726790">347-272-6790</a>
+    <span class="sep">·</span>
+    <a href="http://www.linkedin.com/in/bennett-lin" target="_blank" rel="noopener">linkedin.com/in/bennett-lin</a>
+  </div>
+  <div class="footer-copy">© 2026 Bennett Lin · <a href='/'>Home</a> · <a href='/photography/'>Photography</a></div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="e9648619-77b6-4023-b54a-ca5f86a056ea" data-app-host="app.netlify.com" data-account-tier="free"></script>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reverse Osmosis Water Filtration Unit — Bennett Lin</title>
+<meta name="description" content="For my engineering project at the University of Toledo in 2024, my group decided to tackle one of the grand challenges of engineering: accessing clean…">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Reverse Osmosis Water Filtration Unit — Bennett Lin">
+<meta property="og:description" content="For my engineering project at the University of Toledo in 2024, my group decided to tackle one of the grand challenges of engineering: accessing clean…">
+<meta property="og:image" content="img/waterfilter_1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo_sq.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+  .masonry{display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:start}
+  .col{display:flex; flex-direction:column; gap:36px}
+  .block h3{font-family:var(--mono); font-size:1rem; font-weight:600; text-align:center; margin-bottom:14px}
+  .block p{color:var(--ink-soft); text-align:center; font-size:1.05rem}
+  .yt-embed{position:relative; width:100%; aspect-ratio:16/9; border:1px solid var(--line); overflow:hidden; margin-bottom:14px}
+  .yt-embed iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+  .pair{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:14px}
+  .pair img{border:1px solid var(--line)}
+  .block img, .block video{width:100%; border:1px solid var(--line); margin-bottom:14px}
+  @media(max-width:760px){ .masonry{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class='mark' href='/engineering/'><img class="logo-img" src="img/logo_sq.jpg" alt="Bennett Lin">Bennett Lin</a>
+    <div class="navbtns">
+      <a class='active' href='/engineering/projects'>Projects</a>
+      <a href='/engineering/resume'>Resume</a>
+      <a href='/engineering/contact'>Contact</a>
+      <a href='/photography/'>Photography</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+<div class="pagehead">
+  <div class="tblock"><span class="status built">BUILT</span></div>
+  <h1>Reverse Osmosis Water Filtration Unit</h1>
+</div>
+
+<main>
+  <div class="story">
+    <section class="sec"><div class="sec-media" style="max-width:calc(var(--rowh) * 1.7778 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.7778 + 0px)"><div class="yt" style="flex:1.7778 1.7778 0;aspect-ratio:1.7778"><iframe src="https://www.youtube.com/embed/zdLC0KE8WEM" title="Water Filtration Unit Advertisement" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div></div></div><div class="sec-text"><h3>Overview</h3><p>For my engineering project at the University of Toledo in 2024, my group decided to tackle one of the grand challenges of engineering: accessing clean water. Overall design consisted of a 45psi water pump, RO membrane, and carbon filter.</p></div></section>
+    <section class="sec flip"><div class="sec-text"><h3>Initial Concepts</h3><p>Desalination Design and Waste Water Brine Energy Design concepts sketched out early on with my group before settling on the reverse osmosis approach.</p></div><div class="sec-media" style="max-width:calc(var(--rowh) * 0.7648 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 0.7648 + 0px)"><img loading="lazy" decoding="async" src="img/waterfilter_concept.jpg" alt="Initial concept notebook sketches" style="flex:0.7648 0.7648 0;aspect-ratio:0.7648"></div></div></section>
+    <section class="sec"><div class="sec-media" style="max-width:calc(var(--rowh) * 2.2270 + 12px)"><div class="jrow" style="max-width:calc(var(--rowh) * 2.2270 + 12px)"><img loading="lazy" decoding="async" src="img/waterfilter_1.jpg" alt="Water filtration unit" style="flex:1.0000 1.0000 0;aspect-ratio:1.0000"><img loading="lazy" decoding="async" src="img/waterfilter_parts.jpg" alt="Water filtration unit parts" style="flex:1.2270 1.2270 0;aspect-ratio:1.2270"></div><div class="jrow" style="max-width:calc(var(--rowh) * 1.9994 + 12px)"><img loading="lazy" decoding="async" src="img/waterfilter_2.jpg" alt="Water filtration unit assembled" style="flex:1.3333 1.3333 0;aspect-ratio:1.3333"><img loading="lazy" decoding="async" src="img/waterfilter_3.jpg" alt="Water filtration unit outdoors" style="flex:0.6661 0.6661 0;aspect-ratio:0.6661"></div></div><div class="sec-text"><h3>Water Filtration Unit</h3><p>Wanted a water filtration system that works while also considering a saltwater battery. Ultimately settled on a general system revolved around the reverse osmosis membrane, including a solar panel as a source of power.</p></div></section>
+    <section class="sec-wide"><h3>Challenges</h3><p>Time constraint of two months, where we spent the first month researching our topic. Ordered parts took too long to arrive, the testing kit was not received, and the solar panel was not the correct order, therefore incompatible with our design. Also, 45psi was not enough to filter the water through the RO membrane, though our findings stated that 45psi was the minimum compatible pressure.</p></section>
+    <section class="sec flip"><div class="sec-text"><h3>Fixes</h3><p>Included a shut off valve in the tubing and having it partially closed, creating enough back pressure inside the RO membrane to filter more water.</p><p>Though the ratio wasn't 50/50, it was able to produce a consistent stream of clean water while returning back the brine. About a 1:4 clean water-to-wastewater ratio after more testing.</p></div><div class="sec-media" style="max-width:calc(var(--rowh) * 2.3403 + 12px)"><div class="jrow" style="max-width:calc(var(--rowh) * 2.3403 + 12px)"><video src="video/waterfilter_6511.mp4" autoplay muted loop playsinline style="flex:1.7778 1.7778 0;aspect-ratio:1.7778"></video><video src="video/waterfilter_6533.mp4" autoplay muted loop playsinline style="flex:0.5625 0.5625 0;aspect-ratio:0.5625"></video></div></div></section>
+    <section class="sec-wide"><h3>Future Iterations</h3><p>Plan for a possible upgraded version would consist of a sustainable power source, 3D-printed panels with easy access to RO membrane replacement, a more compact design, a better pump, portability, and affordability. Additionally, it would include testing for water purity, which was not done for the first iteration.</p><div class="links" style="text-align:center; margin-top:8px"><a href="https://drive.google.com/file/d/1-BYIWbFcTbvdoYo2RTT6HmxYnRXIo0SO/view?usp=sharing" target="_blank" rel="noopener">Water Report →</a></div></section>
+  </div>
+</main>
+</div>
+
+<footer>
+  <div class="footer-contact">
+    <a href="mailto:blin11@mit.edu">blin11@mit.edu</a>
+    <span class="sep">·</span>
+    <a href="tel:3472726790">347-272-6790</a>
+    <span class="sep">·</span>
+    <a href="http://www.linkedin.com/in/bennett-lin" target="_blank" rel="noopener">linkedin.com/in/bennett-lin</a>
+  </div>
+  <div class="footer-copy">© 2026 Bennett Lin · <a href='/'>Home</a> · <a href='/photography/'>Photography</a></div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="e9648619-77b6-4023-b54a-ca5f86a056ea" data-app-host="app.netlify.com" data-account-tier="free"></script>

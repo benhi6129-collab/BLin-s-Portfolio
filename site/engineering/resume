@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Resume — Bennett Lin</title>
+<meta name="description" content="Resume of Bennett Lin, mechanical engineering student at MIT.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Resume — Bennett Lin">
+<meta property="og:description" content="Resume of Bennett Lin, mechanical engineering student at MIT.">
+<meta property="og:image" content="img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo_sq.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class='mark' href='/engineering/'><img class="logo-img" src="img/logo_sq.jpg" alt="Bennett Lin">Bennett Lin</a>
+    <div class="navbtns">
+      <a href='/engineering/projects'>Projects</a>
+      <a class='active' href='/engineering/resume'>Resume</a>
+      <a href='/engineering/contact'>Contact</a>
+      <a href='/photography/'>Photography</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+<div class="pagehead"><h1>Resume</h1></div>
+<main>
+  <div class="resume-box">
+    <div>Full resume, kept up to date on Google Drive.</div>
+    <a class="btn" href="https://drive.google.com/file/d/19X-tibIGEM1GIgv5HiWPwUA3HGk4kVhu/view?usp=sharing" target="_blank" rel="noopener">View Resume (PDF)</a>
+  </div>
+</main>
+</div>
+
+<footer>
+  <div class="footer-contact">
+    <a href="mailto:blin11@mit.edu">blin11@mit.edu</a>
+    <span class="sep">·</span>
+    <a href="tel:3472726790">347-272-6790</a>
+    <span class="sep">·</span>
+    <a href="http://www.linkedin.com/in/bennett-lin" target="_blank" rel="noopener">linkedin.com/in/bennett-lin</a>
+  </div>
+  <div class="footer-copy">© 2026 Bennett Lin · <a href='/'>Home</a> · <a href='/photography/'>Photography</a></div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="e9648619-77b6-4023-b54a-ca5f86a056ea" data-app-host="app.netlify.com" data-account-tier="free"></script>

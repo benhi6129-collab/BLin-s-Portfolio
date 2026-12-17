@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Himeji Castle Building Project — Bennett Lin</title>
+<meta name="description" content="A project centered on dimensional analysis and art, scaling and constructing a cardboard model of Himeji Castle from the ground up.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Himeji Castle Building Project — Bennett Lin">
+<meta property="og:description" content="A project centered on dimensional analysis and art, scaling and constructing a cardboard model of Himeji Castle from the ground up.">
+<meta property="og:image" content="img/castle_final.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo_sq.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class='mark' href='/engineering/'><img class="logo-img" src="img/logo_sq.jpg" alt="Bennett Lin">Bennett Lin</a>
+    <div class="navbtns">
+      <a class='active' href='/engineering/projects'>Projects</a>
+      <a href='/engineering/resume'>Resume</a>
+      <a href='/engineering/contact'>Contact</a>
+      <a href='/photography/'>Photography</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+<div class="pagehead">
+  <div class="tblock"><span class="status built">BUILT</span></div>
+  <h1>Himeji Castle Building Project (2024)</h1>
+  <p class="sub">A project centered on dimensional analysis and art, scaling and constructing a cardboard model of Himeji Castle from the ground up.</p>
+  <div style="text-align:center; margin-top:22px">
+    <a class="btn" href="https://drive.google.com/file/d/1bnYk6jANUvUMCmqcNn01_ycPJn0rBjab/view?usp=sharing" target="_blank" rel="noopener" style="font-size:1.1rem; padding:16px 30px">Design Notebook →</a>
+  </div>
+</div>
+
+<main>
+  <div class="story">
+    <section class="sec-solo"><div class="sec-media" style="max-width:calc(var(--rowh) * 1.0000 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.0000 + 0px)"><img loading="lazy" decoding="async" src="img/castle_final.jpg" alt="Finished Himeji Castle model" style="flex:1.0000 1.0000 0;aspect-ratio:1.0000"></div></div></section>
+    <section class="sec-wide"><h3>Build Process</h3></section>
+    <div class="build-gallery"><img loading="lazy" decoding="async" src="img/castle_8.jpg" alt="Castle build stage"><img loading="lazy" decoding="async" src="img/castle_6.jpg" alt="Castle build stage"><img loading="lazy" decoding="async" src="img/castle_7.jpg" alt="Castle build stage"><img loading="lazy" decoding="async" src="img/castle_1.jpg" alt="Castle build stage"><img loading="lazy" decoding="async" src="img/castle_2.jpg" alt="Castle build stage"><img loading="lazy" decoding="async" src="img/castle_3.jpg" alt="Castle build stage"><img loading="lazy" decoding="async" src="img/castle_4.jpg" alt="Castle build stage"><img loading="lazy" decoding="async" src="img/castle_5.jpg" alt="Castle build stage"><img loading="lazy" decoding="async" src="img/castle_11.jpg" alt="Castle build stage"><img loading="lazy" decoding="async" src="img/castle_9.jpg" alt="Castle build stage"><img loading="lazy" decoding="async" src="img/castle_10.jpg" alt="Castle build stage"><img loading="lazy" decoding="async" src="img/castle_12.jpg" alt="Castle build stage"><img loading="lazy" decoding="async" src="img/castle_13.jpg" alt="Castle build stage"></div>
+  </div>
+</main>
+</div>
+
+<footer>
+  <div class="footer-contact">
+    <a href="mailto:blin11@mit.edu">blin11@mit.edu</a>
+    <span class="sep">·</span>
+    <a href="tel:3472726790">347-272-6790</a>
+    <span class="sep">·</span>
+    <a href="http://www.linkedin.com/in/bennett-lin" target="_blank" rel="noopener">linkedin.com/in/bennett-lin</a>
+  </div>
+  <div class="footer-copy">© 2026 Bennett Lin · <a href='/'>Home</a> · <a href='/photography/'>Photography</a></div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="e9648619-77b6-4023-b54a-ca5f86a056ea" data-app-host="app.netlify.com" data-account-tier="free"></script>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projects — Bennett Lin</title>
+<meta name="description" content="Engineering projects by Bennett Lin: FRC and FTC robots, FSAE battery cart, MASLAB autonomous robot, computer vision, and more.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects — Bennett Lin">
+<meta property="og:description" content="Engineering projects by Bennett Lin: FRC and FTC robots, FSAE battery cart, MASLAB autonomous robot, computer vision, and more.">
+<meta property="og:image" content="img/robot_full.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo_sq.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class='mark' href='/engineering/'><img class="logo-img" src="img/logo_sq.jpg" alt="Bennett Lin">Bennett Lin</a>
+    <div class="navbtns">
+      <a class='active' href='/engineering/projects'>Projects</a>
+      <a href='/engineering/resume'>Resume</a>
+      <a href='/engineering/contact'>Contact</a>
+      <a href='/photography/'>Photography</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap-wide">
+  <div class="pagehead"><h1>Projects</h1></div>
+  <div class="project-grid">
+    <a class='grid-card fall-1' href='/engineering/battery-cart'>
+      <div class="thumb"><img loading="lazy" decoding="async" src="img/batterycart_cart.jpg" alt="MIT FSAE MY26 Battery Cart"></div>
+      <div class="ctitle"><span>MIT FSAE MY26 Battery Cart</span><span class="status built">BUILT</span></div>
+    </a>
+    <a class='grid-card fall-2' href='/engineering/maslab'>
+      <div class="thumb"><img loading="lazy" decoding="async" src="img/thumb_maslab.jpg" alt="MASLAB Autonomous Robot"></div>
+      <div class="ctitle"><span>MASLAB Autonomous Robot</span><span class="status built">BUILT</span></div>
+    </a>
+    <a class='grid-card fall-3' href='/engineering/yolo-tracking'>
+      <div class="thumb"><img loading="lazy" decoding="async" src="img/thumb_yolo.jpg" alt="YOLOv11 Object Tracking"></div>
+      <div class="ctitle"><span>YOLOv11 Object Tracking</span><span class="status built">BUILT</span></div>
+    </a>
+    <a class='grid-card fall-4' href='/engineering/ri3d'>
+      <div class="thumb"><img loading="lazy" decoding="async" src="img/thumb_ri3d.jpg" alt="2026 MIT RI3D Robot"></div>
+      <div class="ctitle"><span>2026 MIT RI3D Robot</span><span class="status built">BUILT</span></div>
+    </a>
+    <a class='grid-card fall-5' href='/engineering/robot'>
+      <div class="thumb"><img loading="lazy" decoding="async" src="img/robot_full.jpg" alt="4 Bar Ground Intake"></div>
+      <div class="ctitle"><span>4 Bar Ground Intake</span><span class="status built">BUILT</span></div>
+    </a>
+    <a class='grid-card fall-6' href='/engineering/water-filter'>
+      <div class="thumb"><img loading="lazy" decoding="async" src="img/waterfilter_1.jpg" alt="Water Filtration Unit"></div>
+      <div class="ctitle"><span>Water Filtration Unit</span><span class="status built">BUILT</span></div>
+    </a>
+    <a class='grid-card fall-7' href='/engineering/castle'>
+      <div class="thumb"><img loading="lazy" decoding="async" src="img/castle_final.jpg" alt="Himeji Castle Project"></div>
+      <div class="ctitle"><span>Himeji Castle Project</span><span class="status built">BUILT</span></div>
+    </a>
+    <a class='grid-card fall-8' href='/engineering/robotic-hand'>
+      <div class="thumb"><img loading="lazy" decoding="async" src="img/hand_1.jpg" alt="Simple Robotic Hand"></div>
+      <div class="ctitle"><span>Simple Robotic Hand</span><span class="status built">BUILT</span></div>
+    </a>
+    <a class='grid-card fall-1' href='/engineering/ftc8579'>
+      <div class="thumb"><img loading="lazy" decoding="async" src="img/ftc8579_1.jpg" alt="2019 FTC 8579 Robot"></div>
+      <div class="ctitle"><span>2019 FTC 8579 Robot</span><span class="status built">BUILT</span></div>
+    </a>
+    <a class='grid-card fall-2' href='/engineering/lv-battery'>
+      <div class="thumb"><div class="soon-img"><img loading="lazy" decoding="async" src="img/lv_battery_blur.jpg" alt="Low-Voltage Battery preview"><span class="soon-tag">Coming soon</span></div></div>
+      <div class="ctitle"><span>Low-Voltage Battery</span><span class="status soon">Coming soon</span></div>
+    </a>
+    <a class='grid-card fall-3' href='/engineering/geo-sensor'>
+      <div class="thumb"><div class="soon-img"><img loading="lazy" decoding="async" src="img/geo_sensor_blur.jpg" alt="Geo@MIT Sensor Integration preview"><span class="soon-tag">Coming soon</span></div></div>
+      <div class="ctitle"><span>Geo@MIT Sensor Integration</span><span class="status soon">Coming soon</span></div>
+    </a>
+
+  </div>
+</div>
+
+<footer>
+  <div class="footer-contact">
+    <a href="mailto:blin11@mit.edu">blin11@mit.edu</a>
+    <span class="sep">·</span>
+    <a href="tel:3472726790">347-272-6790</a>
+    <span class="sep">·</span>
+    <a href="http://www.linkedin.com/in/bennett-lin" target="_blank" rel="noopener">linkedin.com/in/bennett-lin</a>
+  </div>
+  <div class="footer-copy">© 2026 Bennett Lin · <a href='/'>Home</a> · <a href='/photography/'>Photography</a></div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="e9648619-77b6-4023-b54a-ca5f86a056ea" data-app-host="app.netlify.com" data-account-tier="free"></script>

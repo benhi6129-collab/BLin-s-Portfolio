@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Team 1023 Robot (B-REX) — Bennett Lin</title>
+<meta name="description" content="For my FRC team, I co-designed the ground intake system for our 2025 season robot. This system consisted of a 4-bar linkage to deploy and retract inside…">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Team 1023 Robot (B-REX) — Bennett Lin">
+<meta property="og:description" content="For my FRC team, I co-designed the ground intake system for our 2025 season robot. This system consisted of a 4-bar linkage to deploy and retract inside…">
+<meta property="og:image" content="img/robot_1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo_sq.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+  .masonry{display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:start}
+  .col{display:flex; flex-direction:column; gap:36px}
+  .block h3{font-family:var(--mono); font-size:1rem; font-weight:600; text-align:center; margin-bottom:14px}
+  .block p{color:var(--ink-soft); text-align:center; font-size:1.05rem}
+  .yt-embed{position:relative; width:100%; aspect-ratio:16/9; border:1px solid var(--line); overflow:hidden}
+  .yt-embed iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+  .pair{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:14px}
+  .pair img{border:1px solid var(--line)}
+  .block img, .block video{width:100%; border:1px solid var(--line); margin-bottom:14px}
+  @media(max-width:760px){ .masonry{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class='mark' href='/engineering/'><img class="logo-img" src="img/logo_sq.jpg" alt="Bennett Lin">Bennett Lin</a>
+    <div class="navbtns">
+      <a class='active' href='/engineering/projects'>Projects</a>
+      <a href='/engineering/resume'>Resume</a>
+      <a href='/engineering/contact'>Contact</a>
+      <a href='/photography/'>Photography</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+<div class="pagehead">
+  <div class="tblock"><span class="status built">BUILT</span></div>
+  <h1>Team 1023 Robot (B-REX) 2025 Season Intake Design</h1>
+</div>
+
+<main>
+  <div class="story">
+    <section class="sec"><div class="sec-media" style="max-width:calc(var(--rowh) * 1.7778 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.7778 + 0px)"><div class="yt" style="flex:1.7778 1.7778 0;aspect-ratio:1.7778"><iframe src="https://www.youtube.com/embed/eXZOVki7iJQ" title="Intake in Action" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div></div></div><div class="sec-text"><h3>Overview</h3><p>For my FRC team, I co-designed the ground intake system for our 2025 season robot. This system consisted of a 4-bar linkage to deploy and retract inside the frame perimeter, which my partner focused on while I focused on creating a smooth intake that could pick up game pieces (4.5”x11.875” PVC pipes) (GP) off the floor.</p></div></section>
+    <section class="sec flip"><div class="sec-text"><h3>Prototype</h3><p>Initial prototype focused on roller spacing to transfer GP over the bumpers. Back-bottom roller designed as an Archimedes screw to help orient GP perpendicular to intake. The screw was meant to twist the edge of the GP to an angle where the top rollers could make contact and orient it into the robot parallel with the indexer. Around 15 inches wide set in between our drivetrain.</p></div><div class="sec-media" style="max-width:calc(var(--rowh) * 1.7125 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.7125 + 0px)"><video src="video/robot_6946.mp4" autoplay muted loop playsinline style="flex:1.7125 1.7125 0;aspect-ratio:1.7125"></video></div></div></section>
+    <section class="sec"><div class="sec-media" style="max-width:calc(var(--rowh) * 1.3333 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.3333 + 0px)"><img loading="lazy" decoding="async" src="img/robot_1.jpg" alt="Intake Design V1" style="flex:1.3333 1.3333 0;aspect-ratio:1.3333"></div></div><div class="sec-text"><h3>Intake Design V1</h3><p>Design includes guide panels in the back with an Archimedes screw as the bottom roller to orient GP. Includes three star wheels at the scoring indexer to push the GP into it. Black compliant wheels for easy intaking with wheel spacing of 1.5" for the front roller to allow GP perpendicular to intake to orient itself when it contacts the screw roller.</p></div></section>
+    <section class="sec flip"><div class="sec-text"><h3>Guide Panels V1</h3><p>3D-printed panels mounted on the swerve modules after intake to push GP into the scoring indexer. The initial panel angles ran from the edge of the intake to the center of the indexer.</p><h3>Notices</h3><p>GP that collided with the intake side panels would go up the intake vertically, becoming jammed. Archimedes screw roller did not play a big role in orienting GP. GP also rode along the guide panels, which increased the time from intaking to indexing and slowed down our cycle times.</p></div><div class="sec-media" style="max-width:calc(var(--rowh) * 1.7792 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.7792 + 0px)"><video src="video/robot_7168.mp4" autoplay muted loop playsinline style="flex:1.7792 1.7792 0;aspect-ratio:1.7792"></video></div></div></section>
+    <section class="sec"><div class="sec-media" style="max-width:calc(var(--rowh) * 3.5569 + 12px)"><div class="jrow" style="max-width:calc(var(--rowh) * 3.5569 + 12px)"><video src="video/robot_angle.mp4" autoplay muted loop playsinline style="flex:1.7778 1.7778 0;aspect-ratio:1.7778"></video><video src="video/robot_guidepanels_2.mp4" autoplay muted loop playsinline style="flex:1.7792 1.7792 0;aspect-ratio:1.7792"></video></div></div><div class="sec-text"><h3>Guide Panels V2</h3><p>Angled panels, 6" long by 3" wide, inserted inside the intake system. They kept GP from riding up vertically, and if one did, it rode up at an angle where the rollers could reorient it, preventing jams. The panels were designed to be bolted to the side panels, but 3M adhesive held them well and they never came off. However, the Archimedes screw roller made the intaking compression too tight.</p></div></section>
+    <section class="sec flip"><div class="sec-text"><h3>Ramp</h3><p>Removed the Archimedes screw roller and replaced it with a ramp: a Lexan polycarbonate arc set at an angle for compression, with wheels meant for touch-and-go intaking. This dramatically sped up the time from intaking to indexing. Included a teeth to help orient GP, later removed due to it digging into carpet, creating additional issues.</p></div><div class="sec-media" style="max-width:calc(var(--rowh) * 2.0460 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 2.0460 + 0px)"><img loading="lazy" decoding="async" src="img/robot_4.jpg" alt="Ramp" style="flex:2.0460 2.0460 0;aspect-ratio:2.0460"></div></div></section>
+    <section class="sec"><div class="sec-media" style="max-width:calc(var(--rowh) * 1.0000 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.0000 + 0px)"><img loading="lazy" decoding="async" src="img/robot_full.jpg" alt="Intake Design V2" style="flex:1.0000 1.0000 0;aspect-ratio:1.0000"></div></div><div class="sec-text"><h3>Intake Design V2</h3><p>Version 2 replaced the bottom roller with a ramp. Included guide panels inside the intake system to orient the GP more smoothly, and more wheels on the front roller to ensure contact with the GP. This intake was faster and more consistent overall. It was a lot more durable and flexible than Version 1.</p></div></section>
+    <section class="sec flip"><div class="sec-text"><h3>Electrical System</h3><p>Optimized electrical component packaging and wire harnessing.</p><p>Split the CAN bus between the drivetrain and mechanical systems to ease troubleshooting and fault isolation.</p><p>Utilizes 3 voltage regulation modules for 2 Limelight perception cameras and the radio network.</p></div><div class="sec-media" style="max-width:calc(var(--rowh) * 1.3333 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.3333 + 0px)"><img loading="lazy" decoding="async" src="img/robot_electrical.jpg" alt="Robot electrical system with Limelight camera and roboRIO" style="flex:1.3333 1.3333 0;aspect-ratio:1.3333"></div></div></section>
+  </div>
+</main>
+</div>
+
+<footer>
+  <div class="footer-contact">
+    <a href="mailto:blin11@mit.edu">blin11@mit.edu</a>
+    <span class="sep">·</span>
+    <a href="tel:3472726790">347-272-6790</a>
+    <span class="sep">·</span>
+    <a href="http://www.linkedin.com/in/bennett-lin" target="_blank" rel="noopener">linkedin.com/in/bennett-lin</a>
+  </div>
+  <div class="footer-copy">© 2026 Bennett Lin · <a href='/'>Home</a> · <a href='/photography/'>Photography</a></div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="e9648619-77b6-4023-b54a-ca5f86a056ea" data-app-host="app.netlify.com" data-account-tier="free"></script>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Simple Robotic Hand — Bennett Lin</title>
+<meta name="description" content="A personal project during the summer of 2023 on beginner Arduino and electronics. Coded a basic sequence in Arduino IDE, and the robotic hand consisted of…">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Simple Robotic Hand — Bennett Lin">
+<meta property="og:description" content="A personal project during the summer of 2023 on beginner Arduino and electronics. Coded a basic sequence in Arduino IDE, and the robotic hand consisted of…">
+<meta property="og:image" content="img/hand_1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo_sq.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+  .masonry{display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:start}
+  .col{display:flex; flex-direction:column; gap:36px}
+  .block h3{font-family:var(--mono); font-size:1rem; font-weight:600; text-align:center; margin-bottom:14px}
+  .block p{color:var(--ink-soft); text-align:center; font-size:1.05rem}
+  .block img, .block video{width:100%; border:1px solid var(--line); margin-bottom:14px}
+  @media(max-width:760px){ .masonry{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class='mark' href='/engineering/'><img class="logo-img" src="img/logo_sq.jpg" alt="Bennett Lin">Bennett Lin</a>
+    <div class="navbtns">
+      <a class='active' href='/engineering/projects'>Projects</a>
+      <a href='/engineering/resume'>Resume</a>
+      <a href='/engineering/contact'>Contact</a>
+      <a href='/photography/'>Photography</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+<div class="pagehead">
+  <div class="tblock"><span class="status built">BUILT</span></div>
+  <h1>Simple Robotic Hand</h1>
+</div>
+
+<main>
+  <div class="story">
+    <section class="sec"><div class="sec-media" style="max-width:calc(var(--rowh) * 1.3118 + 12px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.3118 + 12px)"><img loading="lazy" decoding="async" src="img/hand_1.jpg" alt="Robotic hand" style="flex:0.7498 0.7498 0;aspect-ratio:0.7498"><video src="video/hand_2906.mp4" autoplay muted loop playsinline style="flex:0.5621 0.5621 0;aspect-ratio:0.5621"></video></div></div><div class="sec-text"><h3>Overview</h3><p>A personal project during the summer of 2023 on beginner Arduino and electronics. Coded a basic sequence in Arduino IDE, and the robotic hand consisted of SG90 micro servos, Arduino nano, fishing line, and craft materials.</p><h3>Challenges</h3><p>Originally planned to be able to move with my hand. A designed glove that uses flex sensors to tell the position of the servos on the robotic hand. However, had radio issues, and that was never fulfilled.</p></div></section>
+  </div>
+</main>
+</div>
+
+<footer>
+  <div class="footer-contact">
+    <a href="mailto:blin11@mit.edu">blin11@mit.edu</a>
+    <span class="sep">·</span>
+    <a href="tel:3472726790">347-272-6790</a>
+    <span class="sep">·</span>
+    <a href="http://www.linkedin.com/in/bennett-lin" target="_blank" rel="noopener">linkedin.com/in/bennett-lin</a>
+  </div>
+  <div class="footer-copy">© 2026 Bennett Lin · <a href='/'>Home</a> · <a href='/photography/'>Photography</a></div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="e9648619-77b6-4023-b54a-ca5f86a056ea" data-app-host="app.netlify.com" data-account-tier="free"></script>

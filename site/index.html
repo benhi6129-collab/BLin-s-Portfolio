@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bennett Lin</title>
+<meta name="description" content="Bennett Lin — maker portfolio and photography.">
+<meta property="og:title" content="Bennett Lin">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Lato:wght@300;400&display=swap">
+<link rel="preload" as="image" href="engineering/img/hero.jpg">
+<link rel="preload" as="image" href="photography/img/t/9511b9cdcc9637b203721a866f70880d.jpg">
+<style>
+/* Layout: full-screen split. Two image halves are the buttons; the name sits across the seam. */
+:root{
+  color-scheme:light;
+  --bg:#ffffff; --fg:#1f1f1f; --muted:#7a7a76;
+  --head:"Jost","Futura","Century Gothic","Helvetica Neue",Arial,sans-serif;
+  --body:"Lato","Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);overflow:hidden;-webkit-tap-highlight-color:transparent}
+.split{position:fixed;inset:0;display:flex;background:#111}
+.half{position:relative;flex:1 1 0;min-width:0;min-height:0;overflow:hidden;text-decoration:none;color:#fff;display:flex;align-items:flex-end;justify-content:center;
+  transition:flex-grow .7s cubic-bezier(.2,.8,.2,1);isolation:isolate}
+.half img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.12);opacity:0;
+  transition:transform 1.1s cubic-bezier(.2,.8,.2,1),filter .6s ease,opacity 1s ease}
+.loaded .half img{transform:scale(1);opacity:1}
+.half::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,.08) 35%,rgba(0,0,0,.62) 100%);transition:background .6s ease}
+.label{text-align:center;padding:0 24px calc(clamp(40px,9vh,96px) + env(safe-area-inset-bottom,0px));transform:translateY(24px);opacity:0;transition:transform .9s cubic-bezier(.2,.8,.2,1) .35s,opacity .9s ease .35s}
+.loaded .label{transform:none;opacity:1}
+.kicker{font-family:var(--head);font-size:12px;letter-spacing:.32em;text-transform:uppercase;opacity:.85}
+.title{font-family:var(--head);font-weight:400;font-size:clamp(26px,4.2vw,56px);letter-spacing:.16em;text-transform:uppercase;line-height:1.1;margin:10px 0 18px}
+.enter{display:inline-flex;align-items:center;gap:10px;font-family:var(--head);font-size:12px;letter-spacing:.24em;text-transform:uppercase;padding:12px 22px;border:1px solid rgba(255,255,255,.8);border-radius:2px;transition:background .3s ease,color .3s ease}
+.enter svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.4;transition:transform .3s ease}
+.seam{position:absolute;top:0;bottom:0;width:1px;background:rgba(255,255,255,.35);left:50%;z-index:3;pointer-events:none;transition:left .7s cubic-bezier(.2,.8,.2,1)}
+.name{position:fixed;left:0;right:0;top:calc(clamp(24px,5vh,48px) + env(safe-area-inset-top,0px));z-index:4;text-align:center;pointer-events:none;color:#fff;
+  opacity:0;transform:translateY(-12px);transition:opacity .9s ease .15s,transform .9s cubic-bezier(.2,.8,.2,1) .15s}
+.loaded .name{opacity:1;transform:none}
+.name h1{font-family:var(--head);font-weight:400;font-size:clamp(20px,2.4vw,30px);letter-spacing:.32em;text-transform:uppercase;text-shadow:0 1px 12px rgba(0,0,0,.35);padding-left:.32em}
+.name p{font-family:var(--head);font-size:11px;letter-spacing:.3em;text-transform:uppercase;opacity:.85;margin-top:8px;text-shadow:0 1px 10px rgba(0,0,0,.4)}
+
+@media (hover:hover) and (pointer:fine){
+  .split:hover .half{flex-grow:.8}
+  .split .half:hover{flex-grow:1.25}
+  .half:hover img{transform:scale(1.05)}
+  .split:hover .half:not(:hover) img{filter:grayscale(.6) brightness(.7)}
+  .half:hover .enter{background:#fff;color:var(--fg);border-color:#fff}
+  .half:hover .enter svg{transform:translateX(4px)}
+  .split:has(.eng:hover) .seam{left:61%}
+  .split:has(.photo:hover) .seam{left:39%}
+}
+.half:focus-visible{outline:2px solid #fff;outline-offset:-6px}
+
+/* phones and portrait tablets: stack top/bottom */
+@media (max-width:760px), (orientation:portrait) and (max-width:1024px){
+  .split{flex-direction:column}
+  .seam{top:50%;bottom:auto;left:0!important;right:0;width:auto;height:1px}
+  .label{padding-bottom:clamp(28px,6vh,56px)}
+  .photo .label{padding-bottom:calc(clamp(28px,6vh,56px) + env(safe-area-inset-bottom,0px))}
+  .eng .label{padding-bottom:clamp(28px,6vh,56px)}
+  .eng{align-items:flex-end}
+  .title{font-size:clamp(24px,7vw,40px);margin:6px 0 14px}
+  .enter{padding:10px 18px}
+  .name{top:calc(18px + env(safe-area-inset-top,0px))}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="name">
+  <h1>Bennett Lin</h1>
+  <p>Engineer · Photographer</p>
+</header>
+<main class="split">
+  <a aria-label='Open the maker portfolio' class='half eng' href='/engineering/'>
+    <img src="engineering/img/hero.jpg" alt="">
+    <div class="label">
+      <div class="kicker">Engineering · Robotics · Design</div>
+      <div class="title">Maker Portfolio</div>
+      <span class="enter">Enter <svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+    </div>
+  </a>
+  <a aria-label='Open the photography portfolio' class='half photo' href='/photography/'>
+    <img src="photography/img/t/9511b9cdcc9637b203721a866f70880d.jpg" alt="">
+    <div class="label">
+      <div class="kicker">Nature · Landscape · Astro</div>
+      <div class="title">Photography</div>
+      <span class="enter">Enter <svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+    </div>
+  </a>
+  <span class="seam"></span>
+</main>
+<script>
+  requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.add("loaded")));
+  addEventListener("pageshow",e=>{ if(e.persisted) document.body.classList.add("loaded"); });
+</script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="e9648619-77b6-4023-b54a-ca5f86a056ea" data-app-host="app.netlify.com" data-account-tier="free"></script>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026 MIT RI3D Robot — Bennett Lin</title>
+<meta name="description" content="Robot designed for the 2026 FRC season as an educational tool for high school students to use for brainstorming.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2026 MIT RI3D Robot — Bennett Lin">
+<meta property="og:description" content="Robot designed for the 2026 FRC season as an educational tool for high school students to use for brainstorming.">
+<meta property="og:image" content="img/ri3d_cad.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo_sq.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+  .masonry{display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:start}
+  .col{display:flex; flex-direction:column; gap:36px}
+  .block h3{font-family:var(--mono); font-size:1rem; font-weight:600; text-align:center; margin-bottom:14px}
+  .block p{color:var(--ink-soft); text-align:center; font-size:1.05rem}
+  .block img, .block video{width:100%; border:1px solid var(--line); margin-bottom:14px}
+  @media(max-width:760px){ .masonry{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class='mark' href='/engineering/'><img class="logo-img" src="img/logo_sq.jpg" alt="Bennett Lin">Bennett Lin</a>
+    <div class="navbtns">
+      <a class='active' href='/engineering/projects'>Projects</a>
+      <a href='/engineering/resume'>Resume</a>
+      <a href='/engineering/contact'>Contact</a>
+      <a href='/photography/'>Photography</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+<div class="pagehead">
+  <div class="tblock"><span class="status built">BUILT</span></div>
+  <h1>2026 MIT RI3D Robot</h1>
+  <p class="sub">Robot designed for the 2026 FRC season as an educational tool for high school students to use for brainstorming.</p>
+</div>
+<main>
+  <div class="story">
+    <section class="sec-solo"><h3 class="solo-title">RI3D Robot Version 1</h3><div class="sec-media" style="max-width:calc(var(--rowh) * 1.7778 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.7778 + 0px)"><div class="yt" style="flex:1.7778 1.7778 0;aspect-ratio:1.7778"><iframe src="https://www.youtube.com/embed/W4SILlhPXMI" title="RI3D Robot Version 1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div></div></div></section>
+    <section class="sec"><div class="sec-media" style="max-width:calc(var(--rowh) * 0.7500 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 0.7500 + 0px)"><img loading="lazy" decoding="async" src="img/ri3d_cad.jpg" alt="Intake CAD in Onshape" style="flex:0.7500 0.7500 0;aspect-ratio:0.7500"></div></div><div class="sec-text"><h3>Initial Design</h3><p>I was part of designing and doing hand calculations for intake compression. Intake rollers were polycarbonate 2 inch tubes attached to 3D-printed pulleys that connected to a belt system driven by a Kraken motor on the intake, a conventional 2 bar linkage intake.</p></div></section>
+    <section class="sec flip"><div class="sec-text"><h3>Electrical</h3><p>I also did the entire electrical wiring for the robot. However, issues came up as we designed the hopper with minimal packaging in mind, therefore unsafe electrical wiring techniques were used, as the wires were exposed on the outside.</p></div><div class="sec-media" style="max-width:calc(var(--rowh) * 1.5021 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.5021 + 0px)"><img loading="lazy" decoding="async" src="img/ri3d_electrical.jpg" alt="Robot electrical wiring" style="flex:1.5021 1.5021 0;aspect-ratio:1.5021"></div></div></section>
+    <section class="sec"><div class="sec-media" style="max-width:calc(var(--rowh) * 2.7778 + 12px)"><div class="jrow" style="max-width:calc(var(--rowh) * 2.2366 + 12px)"><img loading="lazy" decoding="async" src="img/ri3d_robot.jpg" alt="Governors Cup robot with green shooter wheels" style="flex:0.7500 0.7500 0;aspect-ratio:0.7500"><img loading="lazy" decoding="async" src="img/ri3d_shot_calc.png" alt="Shooting angle calculation" style="flex:1.4866 1.4866 0;aspect-ratio:1.4866"></div><div class="jrow" style="max-width:calc(var(--rowh) * 2.7778 + 12px)"><video src="video/ri3d_shooting_1.mp4" autoplay muted loop playsinline style="flex:1.0000 1.0000 0;aspect-ratio:1.0000"></video><video src="video/ri3d_shooting_2.mp4" autoplay muted loop playsinline style="flex:1.7778 1.7778 0;aspect-ratio:1.7778"></video></div></div><div class="sec-text"><h3>Iteration for Governors Cup</h3><p>FIRSTxMIT were invited to the inaugural Governors Cup and were asked to showcase our robot, therefore decided to iterate on it to be more reliable. Designed the entire shooting and hopper system, letting all the electronics sit below the hopper and doing shooting angle calculations to shoot at a steeper height, due to the showcase only providing a partial field. 4 inch compliant wheels were used to shoot, with 3D-printed ramps angled around 75 degrees.</p></div></section>
+    <section class="sec-wide"><h3>Wiring Diagrams</h3></section>
+    <section class="sec-solo"><div class="sec-media" style="max-width:calc(var(--rowh) * 2.9277 + 24px)"><div class="jrow" style="max-width:calc(var(--rowh) * 2.6667 + 12px)"><img loading="lazy" decoding="async" src="img/ri3d_cad_electronics.jpg" alt="CAD of electronics packaged under the hopper" style="flex:1.3333 1.3333 0;aspect-ratio:1.3333"><img loading="lazy" decoding="async" src="img/ri3d_hopper_electronics.jpg" alt="Electronics under the hopper on the built robot" style="flex:1.3333 1.3333 0;aspect-ratio:1.3333"></div><div class="jrow" style="max-width:calc(var(--rowh) * 2.9277 + 24px)"><img loading="lazy" decoding="async" src="img/ri3d_wiring_drive.jpg" alt="Drivetrain power and CAN wiring diagram" style="flex:0.9980 0.9980 0;aspect-ratio:0.9980"><img loading="lazy" decoding="async" src="img/ri3d_wiring_radio.jpg" alt="Radio and status light wiring diagram" style="flex:0.9590 0.9590 0;aspect-ratio:0.9590"><img loading="lazy" decoding="async" src="img/ri3d_wiring_mech.jpg" alt="Mechanism power and CAN wiring diagram" style="flex:0.9707 0.9707 0;aspect-ratio:0.9707"></div></div></section>
+  </div>
+</main>
+</div>
+
+<footer>
+  <div class="footer-contact">
+    <a href="mailto:blin11@mit.edu">blin11@mit.edu</a>
+    <span class="sep">·</span>
+    <a href="tel:3472726790">347-272-6790</a>
+    <span class="sep">·</span>
+    <a href="http://www.linkedin.com/in/bennett-lin" target="_blank" rel="noopener">linkedin.com/in/bennett-lin</a>
+  </div>
+  <div class="footer-copy">© 2026 Bennett Lin · <a href='/'>Home</a> · <a href='/photography/'>Photography</a></div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="e9648619-77b6-4023-b54a-ca5f86a056ea" data-app-host="app.netlify.com" data-account-tier="free"></script>

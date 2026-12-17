@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MIT FSAE MY26 Battery Cart — Bennett Lin</title>
+<meta name="description" content="Rules-mandated battery cart to safely transport the battery in and out of the car and to and from the charging station at competition. Must have a deadman…">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MIT FSAE MY26 Battery Cart — Bennett Lin">
+<meta property="og:description" content="Rules-mandated battery cart to safely transport the battery in and out of the car and to and from the charging station at competition. Must have a deadman…">
+<meta property="og:image" content="img/batterycart_cart.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo_sq.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+  .masonry{display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:start}
+  .col{display:flex; flex-direction:column; gap:36px}
+  .block h3{font-family:var(--mono); font-size:1rem; font-weight:600; text-align:center; margin-bottom:14px}
+  .block p{color:var(--ink-soft); text-align:center; font-size:1.05rem}
+  .block img, .block video{width:100%; border:1px solid var(--line); margin-bottom:14px}
+  .pair{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:14px}
+  .pair img, .pair video{border:1px solid var(--line); margin-bottom:0}
+  .full-block{max-width:100%}
+  @media(max-width:760px){ .masonry{grid-template-columns:1fr} .pair{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class='mark' href='/engineering/'><img class="logo-img" src="img/logo_sq.jpg" alt="Bennett Lin">Bennett Lin</a>
+    <div class="navbtns">
+      <a class='active' href='/engineering/projects'>Projects</a>
+      <a href='/engineering/resume'>Resume</a>
+      <a href='/engineering/contact'>Contact</a>
+      <a href='/photography/'>Photography</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+<div class="pagehead">
+  <div class="tblock"><span class="status built">BUILT</span></div>
+  <h1>MIT FSAE MY26 Battery Cart</h1>
+  <p class="sub">Rules-mandated battery cart to safely transport the battery in and out of the car and to and from the charging station at competition. Must have a deadman brake system to prevent the cart from rolling away, and a hydraulic lift to lift the 45kg battery into the car from underneath.</p>
+</div>
+
+<main>
+  <div class="story">
+    <section class="sec"><div class="sec-media" style="max-width:calc(var(--rowh) * 1.0000 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.0000 + 0px)"><img loading="lazy" decoding="async" src="img/batterycart_cart.jpg" alt="Battery cart" style="flex:1.0000 1.0000 0;aspect-ratio:1.0000"></div></div><div class="sec-text"><h3>Project Goals</h3>
+        <p>Designed and fabricated a hydraulic scissor-lift cart to safely transport a 45kg battery with an integrated custom deadman brake system and tool mounts. The goal for this project was to make a new cart to replace the old battery cart.</p>
+        <h3>Issues with the Old Cart</h3>
+        <p>The deadman brakes did not work well, the wheels were making too much noise, and it had a hard time loading into the car due to poor steering.</p>
+        <h3>New Cart Goals</h3>
+        <p>New custom deadman brakes, modular disconnect of the handle, and 4 rotating caster wheels to improve steering. Additional add-ons are a tool mount for battery tools and a fire extinguisher mount.</p></div></section>
+    <section class="sec-wide"><h3>Preliminary Design</h3>
+      <p>I wanted to go with a large base. Decided on making the chassis out of 2x1 aluminum extrusion since they were affordable and easy to assemble. The dimensions were 17.5 inches width and 31.5 inches in length for the chassis. Also we were not going to purchase a new hydraulic, but renew the old cart's hydraulic, therefore, the hydraulic was hand measured and CADed, same with some cheap 6 inch caster wheels that were ordered. Additionally, with these caster wheels, we were able to modify them so that the back 2 wheels have locks that make them lock in spinning rotation, but not rolling, as that would be the job of the deadman brakes.</p></section>
+    <section class="sec flip"><div class="sec-text"><h3>Scissor Lift</h3>
+        <p>Scissor lift was made out of 0.25 inch material, manufactured from a CNC waterjet. 1 inch center rod and 0.25 inch diameter railing rods were CNC turned on a lathe.</p><p>Calculated linkage forces for the welded steel 2-bar lift with lever actuation, maintaining a 2x safety factor.</p></div><div class="sec-media" style="max-width:calc(var(--rowh) * 1.8750 + 24px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.8750 + 24px)"><img loading="lazy" decoding="async" src="img/batterycart_scissorlift_cad.jpg" alt="Scissor lift CAD" style="flex:0.7500 0.7500 0;aspect-ratio:0.7500"><video src="video/batterycart_waterjet.mp4" autoplay muted loop playsinline style="flex:0.5625 0.5625 0;aspect-ratio:0.5625"></video><video src="video/batterycart_lathe.mp4" autoplay muted loop playsinline style="flex:0.5625 0.5625 0;aspect-ratio:0.5625"></video></div></div></section>
+    <section class="sec"><div class="sec-media" style="max-width:calc(var(--rowh) * 1.7778 + 0px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.5000 + 12px)"><img loading="lazy" decoding="async" src="img/batterycart_scissorlift_jig.jpg" alt="Scissor lift jigged up on table" style="flex:0.7500 0.7500 0;aspect-ratio:0.7500"><img loading="lazy" decoding="async" src="img/batterycart_scissorlift_finished.jpg" alt="Finished scissor lift" style="flex:0.7500 0.7500 0;aspect-ratio:0.7500"></div><div class="jrow" style="max-width:calc(var(--rowh) * 1.7778 + 0px)"><video src="video/batterycart_lasercut.mp4" autoplay muted loop playsinline style="flex:1.7778 1.7778 0;aspect-ratio:1.7778"></video></div></div><div class="sec-text"><h3>Rollers, Plates &amp; Tabs</h3>
+        <p>The railing rods will also have nylon rollers to roll smoothly on U-Channels attached to the cart chassis and bed, all mounted on a modular aluminum extrusion frame assembly. Reinforcement plate and tabs that connect to the hydraulic lift were manufactured from Fablight fiber optic laser cutting. Bushings for the center rods were ordered, and the shorter rods at the ends of the scissor lift were connected to 0.25 inch tabs on the chassis and bed.</p></div></section>
+    <section class="sec flip"><div class="sec-text"><h3>Hydraulic Piston Integration</h3>
+        <p>The scissor lift was installed on the chassis and the refurbished hydraulic piston from the old cart was integrated to raise the battery into the car from underneath.</p></div><div class="sec-media" style="max-width:calc(var(--rowh) * 1.8750 + 24px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.8750 + 24px)"><video src="video/batterycart_lift_install.mp4" autoplay muted loop playsinline style="flex:0.5625 0.5625 0;aspect-ratio:0.5625"></video><img loading="lazy" decoding="async" src="img/batterycart_hydraulic.jpg" alt="Hydraulic piston integrated into chassis" style="flex:0.7500 0.7500 0;aspect-ratio:0.7500"><video src="video/batterycart_hydraulic_use.mp4" autoplay muted loop playsinline style="flex:0.5625 0.5625 0;aspect-ratio:0.5625"></video></div></div></section>
+    <section class="sec"><div class="sec-media" style="max-width:calc(var(--rowh) * 2.0625 + 24px)"><div class="jrow" style="max-width:calc(var(--rowh) * 2.0625 + 24px)"><img loading="lazy" decoding="async" src="img/batterycart_deadman_1.jpg" alt="Custom deadman brake mounted on chassis" style="flex:0.7500 0.7500 0;aspect-ratio:0.7500"><img loading="lazy" decoding="async" src="img/batterycart_deadman_2.jpg" alt="Custom deadman brake, rear view" style="flex:0.7500 0.7500 0;aspect-ratio:0.7500"><video src="video/batterycart_deadman_brake.mp4" autoplay muted loop playsinline style="flex:0.5625 0.5625 0;aspect-ratio:0.5625"></video></div></div><div class="sec-text"><h3>Custom Deadman Brakes</h3>
+        <p>Designed in Autodesk Fusion and resin printed in Tough 2000 at Formlabs. Included a 2 inch long, 120lb spring load spring for each brake, tied to a bike brake cable.</p>
+        <p>Spring load and torque were rated for the cart, and the brakes are mounted on a quick-release handlebar to facilitate battery installation.</p>
+        <h3>Notices</h3>
+        <p>Did not have time to design a cable reroute for better torque on the cable.</p></div></section>
+    <section class="sec flip"><div class="sec-text"><h3>Finished Cart</h3>
+        <p>A Milwaukee tool mount was added along with a tool mount and a 5lb fire extinguisher mount.</p></div><div class="sec-media" style="max-width:calc(var(--rowh) * 1.5000 + 12px)"><div class="jrow" style="max-width:calc(var(--rowh) * 1.5000 + 12px)"><img loading="lazy" decoding="async" src="img/batterycart_finished_1.jpg" alt="Finished battery cart" style="flex:0.7500 0.7500 0;aspect-ratio:0.7500"><img loading="lazy" decoding="async" src="img/batterycart_finished_2.jpg" alt="Battery cart in action with battery loaded" style="flex:0.7500 0.7500 0;aspect-ratio:0.7500"></div></div></section>
+    </div>
+</main>
+</div>
+
+<footer>
+  <div class="footer-contact">
+    <a href="mailto:blin11@mit.edu">blin11@mit.edu</a>
+    <span class="sep">·</span>
+    <a href="tel:3472726790">347-272-6790</a>
+    <span class="sep">·</span>
+    <a href="http://www.linkedin.com/in/bennett-lin" target="_blank" rel="noopener">linkedin.com/in/bennett-lin</a>
+  </div>
+  <div class="footer-copy">© 2026 Bennett Lin · <a href='/'>Home</a> · <a href='/photography/'>Photography</a></div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="e9648619-77b6-4023-b54a-ca5f86a056ea" data-app-host="app.netlify.com" data-account-tier="free"></script>
