@@ -1,4 +1,4 @@
-# Netlify reads this when the repo is linked: no build step, publish the site/ folder.
+# Netlify reads this when the repo is linked: no build step, publish the docs/ folder.
 [build]
-  publish = "site"
+  publish = "docs"
   command = ""

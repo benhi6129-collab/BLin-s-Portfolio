@@ -2,5 +2,5 @@
 
 Source for Bennett Lin's portfolio site (engineering and photography).
 
-- `site/` is exactly what gets published. Edit files there.
-- Netlify deploys `site/` automatically on every push to `main` (see `netlify.toml`).
+- `docs/` is exactly what gets published. Edit files there.
+- GitHub Pages serves `docs/` on the `main` branch at bennettlin.net, and republishes on every push.
